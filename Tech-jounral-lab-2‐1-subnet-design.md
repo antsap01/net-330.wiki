@@ -4,7 +4,7 @@ config t: This allows you to make configuration changes (t stands for terminal) 
 
 Once you create vlans you can add them to interfaces using: _Interface range FastEthernet 0/x-y_ (this  allows you to configure more than one port at a time) after this run these commands to assign the VLAN to the interface you choose:
 
-_switchport mode access _
+_switchport mode access_
 
 _switchport access vlan_ (add VLAN number here i.e. 100 or 110)
 
