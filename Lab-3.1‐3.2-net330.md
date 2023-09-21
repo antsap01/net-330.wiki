@@ -2,7 +2,7 @@ Anthony Saporito
 NET-330
 
 
-Lab prep: 
+**## Lab prep: **
 
 To start, place a server on to the Distribution Layer of the packet tracer model. 
 
@@ -31,7 +31,7 @@ Exit
 
 Once this is configured connect the Server and the East-core-switch-01 one with a straight through cable. If this works the server should be able to ping any device on the network 
 
-Actual lab (3.2)
+**## Actual lab (3.2)**
 
 How to create pools
 To create pools go into the server and click on services and select DHCP. Enable it (turn service on) and make the configuration changes based on the vlan port you are assigning the DHCP addresses too. Screenshot below for example:
