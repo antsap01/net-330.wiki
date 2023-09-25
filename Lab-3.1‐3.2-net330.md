@@ -2,7 +2,7 @@ Anthony Saporito
 NET-330
 
 
-**## Lab prep: **
+**## Lab prep:**
 
 To start, place a server on to the Distribution Layer of the packet tracer model. 
 
