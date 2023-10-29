@@ -44,8 +44,7 @@ to do this run this command on the BTV router _ip route 0.0.0.0 0.0.0.0 192.168.
 **setting up BGP**
 
 
-**Burlington BTV:**
-
+_**Burlington BTV:**_
 
 router bgp 3033 
 
@@ -64,7 +63,7 @@ network 172.16.5.0 mask 255.255.255.0
 network 172.16.6.0 mask 255.255.255.0
 
 
-**Vermont-ISP:**
+_**Vermont-ISP:**_
 
 router bgp 1010
 
@@ -79,7 +78,7 @@ neighbor 172.16.0.1 remote-as 3033
 redistribute ospf 1
 
 
-**Pacific-ISP:** 
+_**Pacific-ISP:**_ 
 
 router bgp 2054 
 
@@ -96,7 +95,7 @@ neighbor 192.168.4.2 remote-as 5132
 redistribute ospf 1
 
 
-**Partner Company router:** 
+_**Partner Company router:**_ 
 
 bgp log-neighbor-changes 
 
@@ -109,7 +108,7 @@ network 10.15.6.0 mask 255.255.255.0
 redistribute ospf 1
 
 
-**Customer Company:** 
+_**Customer Company:**_ 
 
 bgp log-neighbor-changes 
 
